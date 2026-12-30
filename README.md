@@ -1,14 +1,16 @@
-# Unique Commit for vpsesign
+<!-- profile:generated -->
+# Hi, I'm vpsesign
 
-Random data: llllllllll
-Date: 2026-08-12
+Mainly writing vpsesign; occasionally documenting what I learn.
 
-<!-- docs:development:0ff54dd8 -->
-## Development
+### Projects
 
-A clean checkout plus the checks below is usually enough to reproduce a reported issue.
+| Repository | Description | Language |
+|---|---|---|
+| [docs-41f4](https://github.com/vpsesign/docs-41f4) | Personal workspace for experiments. | - |
 
-- Avoid unrelated cleanup in the same change.
-- Add a test when behavior changes.
-- Prefer small commits with clear messages.
-<!-- /docs:development:0ff54dd8 -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vpsesign&theme=github_dark&hide_border=true" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vpsesign&theme=github_dark" />
+
+![Profile views](https://komarev.com/ghpvc/?username=vpsesign&color=F05138)
